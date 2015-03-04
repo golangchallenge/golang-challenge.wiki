@@ -4,9 +4,9 @@
 
 ###Others
 
-1. Thank you for the challenge. It was fun and an awesome "excuse" to read through some golang source code such as encode/json and image/png.
+> Thank you for the challenge. It was fun and an awesome "excuse" to read through some golang source code such as encode/json and image/png.
 
-2. I had a great time working on this. I got a great excuse to browse parts of the standard library I hadn't visited before. I really appreciate the initiative that you guys are taking with this.
+> I had a great time working on this. I got a great excuse to browse parts of the standard library I hadn't visited before. I really appreciate the initiative that you guys are taking with this.
 
 3. I really liked this challenge. It was fun to learn a bit more about the low level parsing of bits & bytes. :)
 
