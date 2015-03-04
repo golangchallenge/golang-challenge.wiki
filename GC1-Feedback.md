@@ -1,6 +1,6 @@
 ###Francesc Flores from Google
 
-During my long flight back to San Francisco I had the time to work on the Go challenge. Congrats on the organization! The problem was fun to solve and I'm sure people will learn a lot from it.
+> During my long flight back to San Francisco I had the time to work on the Go challenge. Congrats on the organization! The problem was fun to solve and I'm sure people will learn a lot from it.
 
 ###Others
 
