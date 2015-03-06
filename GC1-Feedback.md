@@ -35,3 +35,5 @@
 15. The challenge was pretty fun. Thanks for setting up the challenge.
 
 16. Thanks for hosting the challenge!
+
+17. Thanks for organising the challenges. I had great fun solving the first one. I have never looked at binary protocols before so I learned loads!
