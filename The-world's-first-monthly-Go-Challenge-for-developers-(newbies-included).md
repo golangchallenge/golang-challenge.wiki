@@ -1,3 +1,4 @@
+
 ![update.jpg](/images/update.jpg)
 
 * This first Go challenge is now closed.
